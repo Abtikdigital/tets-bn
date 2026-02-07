@@ -12,6 +12,6 @@
   "keywords": [],
   "dependencies": {
     "express": "^5.2.1",
-    "ysql": "^0.0.6"
+    "mysql2": "^3.16.3"
   }
 }
