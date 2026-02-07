@@ -10,10 +10,10 @@ const app = express();
   - "localhost" -> if mysql running locally
 */
 const db = mysql.createConnection({
-  host: "mysql",
+  host: "mysqlcontainer",
   user: "root",
   password: "root",
-  database: "testdb",
+  database: "mysql",
   port: 3306,
 });
 
@@ -52,6 +52,6 @@ app.get("/", (req, res) => {
 
 const PORT = 3000;
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
   console.log(`🚀 API running on http://localhost:${PORT}`);
 });
